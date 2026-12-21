@@ -1,165 +1,169 @@
-<!doctype html><html lang="pt-BR"><head><meta charset="utf-8"><title>Coleção Game · iamT</title><meta name="description" content="Programa gratuito para Windows que organiza coleções de games, consoles, controles, quadrinhos e action figures. Feito por iamT."><link rel="icon" href="../favicon.svg" type="image/svg+xml"><meta name=viewport content="width=device-width,initial-scale=1,viewport-fit=cover"><meta property="og:title" content="Coleção Game · iamT"><meta property="og:description" content="Organize sua coleção de games no Windows. Grátis, sem conta, sem nuvem."><meta property="og:type" content="website"><meta property="og:image" content="https://www.iamt.com.br/colecaogame/img/colecao.webp">
-<link rel="preconnect" href="https://fonts.googleapis.com">
-<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,500;12..96,700&family=IBM+Plex+Sans:ital,wght@0,400;0,500;0,600;1,400&family=IBM+Plex+Mono:wght@400;500&display=swap">
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Coleção Game · iamT</title>
+<meta name="description" content="Coleção Game: programa gratuito para Windows que organiza coleções de games, consoles, controles e colecionáveis. Capa e sinopse automáticas, gastos, vendas, vendedores e relatórios.">
+<link rel="icon" href="../favicon.svg" type="image/svg+xml">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Big+Shoulders+Display:wght@800;900&family=Bungee&family=Bungee+Shade&family=Chakra+Petch:wght@400;500;600;700&family=VT323&display=swap">
 <style>
-:root{--paper:#f3f6f6;--sheet:#ffffff;--ink:#12323a;--muted:#557079;--rule:#d3dfe1;--teal:#00809a;--teal-deep:#0c3c47;--mark:#b8862b;--shadow:0 1px 2px rgba(12,60,71,.06),0 12px 32px -12px rgba(12,60,71,.22);--display:"Bricolage Grotesque","Segoe UI",system-ui,sans-serif;--body:"IBM Plex Sans","Segoe UI",system-ui,sans-serif;--mono:"IBM Plex Mono",ui-monospace,Consolas,monospace;--read:40rem;--wide:72rem;color-scheme:light}
-@media (prefers-color-scheme:dark){:root{--paper:#0d1b1f;--sheet:#13262b;--ink:#e3eef0;--muted:#93adb4;--rule:#24404a;--teal:#3fb7cc;--teal-deep:#0a2e36;--mark:#d9a64a;--shadow:0 1px 2px rgba(0,0,0,.3),0 14px 36px -14px rgba(0,0,0,.7);color-scheme:dark}}
 *{box-sizing:border-box}
-body{margin:0;background:var(--paper);color:var(--ink);font:400 1.0625rem/1.65 var(--body);padding-inline:20px;padding-block:0 4rem;-webkit-font-smoothing:antialiased}
-h1,h2,h3{font-family:var(--display);font-weight:700;line-height:1.1;text-wrap:balance;margin:0;letter-spacing:-.015em}
-p{margin:0}img{max-width:100%}
-.col{max-width:var(--read);margin-inline:auto}.wide{max-width:var(--wide);margin-inline:auto}
-.label{font:500 .75rem/1.2 var(--mono);letter-spacing:.12em;text-transform:uppercase;color:var(--teal)}
-a{color:var(--teal)}:focus-visible{outline:2px solid var(--teal);outline-offset:3px}
-.top{display:flex;justify-content:space-between;align-items:center;gap:1rem;flex-wrap:wrap;padding-block:1.5rem;border-bottom:1px solid var(--rule)}
-.top .brand{font:500 .8125rem var(--mono);color:var(--muted)}.top .brand b{color:var(--ink);font-weight:500}
-.hero{padding-block:clamp(2.5rem,7vw,5rem) 2rem;display:grid;gap:1.75rem}
-.stamp{display:inline-flex;align-items:center;gap:.6rem;font:500 .8125rem var(--mono);color:var(--teal);border:1.5px solid var(--teal);border-radius:4px;padding:.3rem .65rem;transform:rotate(-1.5deg);width:max-content;max-width:100%}
-.hero h1{font-size:clamp(2.5rem,7vw,4.75rem)}.hero h1 span{color:var(--teal)}
-.lede{font-size:clamp(1.125rem,2.2vw,1.3rem);color:var(--muted);max-width:36rem}
-.facts{display:flex;flex-wrap:wrap;gap:.5rem 2rem;padding-top:.5rem;margin:0}.facts div{display:grid;gap:.15rem}
-.facts dt{font:500 .7rem var(--mono);letter-spacing:.1em;text-transform:uppercase;color:var(--muted)}.facts dd{margin:0;font-weight:500}
-.cta{display:flex;flex-wrap:wrap;align-items:center;gap:1rem 1.5rem}
-.btn{display:inline-flex;align-items:center;gap:.6rem;font:600 1.05rem var(--body);background:var(--teal);color:#fff;text-decoration:none;padding:.95rem 1.5rem;border-radius:6px;box-shadow:var(--shadow)}
-@media (prefers-color-scheme:dark){.btn{color:#04222a}}
-.btn:hover{filter:brightness(1.08)}.cta small{font:400 .8125rem var(--mono);color:var(--muted)}
-.window{background:var(--sheet);border:1px solid var(--rule);border-radius:10px;box-shadow:var(--shadow);overflow:hidden}
-.window .bar{display:flex;align-items:center;gap:.75rem;padding:.55rem .9rem;border-bottom:1px solid var(--rule);font:500 .75rem var(--mono);color:var(--muted)}
-.window .bar i{display:flex;gap:5px}.window .bar i::before,.window .bar i::after,.window .bar i b{content:"";width:9px;height:9px;border-radius:50%;background:var(--rule);display:block}
-.window img{display:block;width:100%;height:auto}
-figure{margin:0}figcaption{font-size:.875rem;color:var(--muted);padding-top:.75rem;max-width:var(--read)}
-.hero-shot{margin-top:1rem}
-section{padding-block:clamp(3rem,8vw,5.5rem) 0}
-section h2{font-size:clamp(1.75rem,4vw,2.5rem);margin-top:.6rem}
-section .intro{margin-top:1.1rem;display:grid;gap:1rem}
-.contrast{display:grid;grid-template-columns:1fr 1fr;gap:1px;background:var(--rule);border:1px solid var(--rule);border-radius:8px;overflow:hidden;margin-top:2rem}
-.contrast>div{background:var(--sheet);padding:1.25rem 1.4rem;min-width:0}
-.contrast h3{font:500 .75rem var(--mono);letter-spacing:.12em;text-transform:uppercase;color:var(--muted);margin-bottom:.8rem}.contrast .after h3{color:var(--teal)}
-.contrast ul{margin:0;padding:0;list-style:none;display:grid;gap:.6rem}
-.contrast li{padding-left:1.1rem;position:relative;font-size:.975rem;line-height:1.5}
-.contrast li::before{content:"";position:absolute;left:0;top:.62em;width:6px;height:1.5px;background:var(--muted)}.contrast .after li::before{background:var(--teal);height:2px}
-.results{display:grid;grid-template-columns:repeat(auto-fit,minmax(14rem,1fr));gap:2rem 2.5rem;margin-top:2.5rem}
-.results div{border-top:2px solid var(--ink);padding-top:.9rem;display:grid;gap:.4rem;align-content:start}
-.results strong{font:700 1.6rem/1.1 var(--display)}.results p{color:var(--muted);font-size:.95rem;line-height:1.5}
-.flow{display:grid;gap:clamp(2.5rem,6vw,4rem);margin-top:2.5rem}
-.step{display:grid;grid-template-columns:minmax(0,20rem) minmax(0,1fr);gap:2rem;align-items:center}
-.step .txt{display:grid;gap:.6rem}.step .n{font:500 .8125rem var(--mono);color:var(--teal)}.step h3{font-size:1.4rem}.step p{color:var(--muted)}
-.gallery{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:2.5rem 2rem;margin-top:2.5rem}
-.skins{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:1.5rem 1.25rem;margin-top:2.5rem}
-.skins figcaption{padding-top:.5rem}
-.tech{background:var(--teal-deep);color:#e3eef0;border-radius:12px;padding:clamp(1.75rem,5vw,3.5rem);margin-top:clamp(3rem,8vw,5.5rem)}
-.tech .label{color:#7fd3e2}.tech h2{color:#fff}.tech .intro p{color:#b9d0d5}
-.stack{display:grid;grid-template-columns:repeat(auto-fit,minmax(15rem,1fr));gap:1.75rem 2.5rem;margin-top:2.25rem}
-.stack div{display:grid;gap:.35rem;align-content:start}.stack h3{font:600 1rem var(--body);letter-spacing:0;color:#fff}
-.stack p{color:#b9d0d5;font-size:.95rem;line-height:1.55}.stack code{font:400 .85em var(--mono);color:#7fd3e2}
-.note{margin-top:2rem;background:var(--sheet);border:1px solid var(--rule);border-left:3px solid var(--mark);border-radius:6px;padding:1rem 1.25rem;font-size:.95rem;color:var(--muted)}
-.note b{color:var(--ink)}
-footer{margin-top:3rem;padding-top:1.5rem;border-top:1px solid var(--rule);font-size:.875rem;color:var(--muted);display:grid;gap:.4rem}
-@media (max-width:760px){.contrast,.step,.gallery{grid-template-columns:minmax(0,1fr)}.skins{grid-template-columns:repeat(2,minmax(0,1fr))}.step .txt{order:-1}}
-</style></head><body>
-<a href="../" style="position:fixed;z-index:50;left:16px;top:calc(env(safe-area-inset-top,0px) + 12px);font:500 13px/1 'IBM Plex Mono',ui-monospace,monospace;color:#fff;background:#0b0a0d;border:2px solid #000;padding:9px 12px;text-decoration:none;box-shadow:3px 3px 0 #ff2fd1">← iamT</a>
-<header class="top wide" style="padding-top:3.4rem">
-  <span class="brand"><b>Programa gratuito</b> · Organizador de coleção</span>
-  <span class="brand">Windows · 2026</span>
+:root{--concrete:#a29d93;--ink:#0b0a0d;--paper:#ece7dc;--magenta:#ff2fd1;--cyan:#18f0ff;--acid:#d6ff1f;--violet:#7b3cff;--line:#0b0a0d;--bw:3px;--hard:8px 8px 0 #0b0a0d;--display:"Big Shoulders Display",Impact,"Arial Narrow",sans-serif;--pop:"Bungee","Arial Black",sans-serif;--shade:"Bungee Shade","Bungee",sans-serif;--body:"Chakra Petch","Segoe UI",system-ui,sans-serif;--term:"VT323",ui-monospace,Consolas,monospace;--gut:clamp(16px,3.5vw,44px)}
+html{scroll-behavior:smooth}
+body{margin:0;background:var(--concrete);color:var(--ink);font:500 1.02rem/1.6 var(--body);padding-inline:var(--gut);overflow-x:clip}
+body::before{content:"";position:fixed;inset:0;pointer-events:none;z-index:-1;background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='420' height='420'%3E%3Cfilter id='c'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.035' numOctaves='5' seed='4'/%3E%3CfeColorMatrix values='0 0 0 0 .2 0 0 0 0 .19 0 0 0 0 .18 0 0 0 .55 0'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23c)'/%3E%3C/svg%3E"),radial-gradient(circle at 15% 25%,rgba(0,0,0,.18) 0 1px,transparent 2px),radial-gradient(circle at 60% 70%,rgba(255,255,255,.2) 0 1px,transparent 2px);background-size:420px 420px,19px 23px,31px 29px}
+img{max-width:100%;height:auto;display:block}
+a{color:inherit}
+h1,h2,h3,p{margin:0}
+:focus-visible{outline:3px solid var(--acid);outline-offset:3px}
+.wrap{max-width:1400px;margin-inline:auto;position:relative;z-index:1}
+.taskbar{position:sticky;top:0;z-index:100;margin-inline:calc(var(--gut)*-1);padding:6px var(--gut);display:flex;align-items:center;gap:10px;flex-wrap:wrap;background:linear-gradient(180deg,#5b5468 0%,#2b2533 48%,#1a1520 52%,#2e2836 100%);border-bottom:2px solid #000;box-shadow:inset 0 1px 0 rgba(255,255,255,.35)}
+.start{display:flex;align-items:center;gap:8px;padding:4px 14px 4px 8px;border-radius:0 14px 14px 0;font:400 .9rem var(--pop);color:#fff;text-decoration:none;background:linear-gradient(180deg,#ff6ae6,#ff2fd1 45%,#b3009a);border:2px solid #000}
+.taskbar nav{display:flex;gap:6px;flex:1;flex-wrap:wrap}
+.taskbar nav a{font:500 .78rem var(--body);text-transform:uppercase;letter-spacing:.08em;color:var(--paper);text-decoration:none;padding:4px 10px;border:1px solid rgba(0,0,0,.6);background:linear-gradient(180deg,rgba(255,255,255,.14),rgba(255,255,255,.02))}
+.taskbar nav a:hover{background:var(--cyan);color:var(--ink)}
+.tray{font:1.2rem var(--term);color:var(--acid);padding:2px 10px;border:1px inset #000;background:#0d0a12}
+@media (max-width:760px){.taskbar nav{display:none}.tray{margin-left:auto}}
+.stamp{display:flex;flex-wrap:wrap;gap:10px;align-items:center;font:1.15rem var(--term);text-transform:uppercase;margin-top:clamp(22px,4vw,52px)}
+.stamp span{border:2px solid var(--ink);padding:0 8px;background:var(--paper)}
+.stamp span.r{background:var(--magenta);color:#fff;transform:rotate(-2deg)}
+h1{font:900 clamp(4rem,15vw,12rem)/.82 var(--display);text-transform:uppercase;letter-spacing:-.02em;margin-top:18px;color:var(--ink)}
+h1 span{color:var(--magenta);-webkit-text-stroke:3px var(--ink);text-shadow:6px 6px 0 var(--ink)}
+.lede{max-width:760px;margin-top:24px;font-size:clamp(1.02rem,1.6vw,1.2rem);background:var(--paper);border:3px solid var(--ink);padding:14px 16px;box-shadow:var(--hard);border-left:10px solid var(--magenta)}
+.metrics{display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:3px;max-width:900px;margin-top:26px;background:var(--ink);border:3px solid var(--ink);box-shadow:var(--hard)}
+.metrics div{background:var(--paper);padding:10px 12px}
+.metrics dt{font:1.1rem var(--term);text-transform:uppercase;color:#6a655d}
+.metrics dd{margin:0;font:800 1.2rem/1.2 var(--display);text-transform:uppercase}
+.btn{display:inline-flex;align-items:center;gap:10px;font:400 .95rem var(--pop);text-transform:uppercase;text-decoration:none;color:var(--ink);background:var(--acid);border:3px solid #000;padding:11px 16px;box-shadow:5px 5px 0 #000;transition:transform .12s,box-shadow .12s}
+.btn:hover{transform:translate(-2px,-2px);box-shadow:7px 7px 0 #000}
+.btn:active{transform:translate(4px,4px);box-shadow:1px 1px 0 #000}
+.btn.alt{background:var(--magenta);color:#fff}
+.cta{display:flex;flex-wrap:wrap;gap:18px;align-items:center;margin-top:30px}
+.cta small{font:1.15rem var(--term);text-transform:uppercase;background:var(--ink);color:var(--acid);padding:0 10px}
+.btn.big{font-size:1.15rem;padding:16px 24px}
+.crt{background:#1d1a21;border:3px solid #000;border-radius:22px;padding:clamp(10px,1.8vw,18px);box-shadow:var(--hard),inset 0 0 0 3px #3b3542;margin:40px 0 0}
+.crt img{border:3px solid #000;border-radius:14px;width:100%}
+.crt figcaption{display:flex;gap:10px;justify-content:space-between;align-items:center;padding-top:10px;font:1.1rem var(--term);color:#a59fae}
+.doss{margin-top:clamp(60px,9vw,120px);display:grid;grid-template-columns:clamp(74px,8vw,124px) minmax(0,1fr);gap:clamp(12px,2vw,28px)}
+.spine{background:var(--ink);color:var(--paper);display:flex;flex-direction:column;align-items:center;gap:14px;padding:14px 0;position:sticky;top:60px;align-self:start;max-height:calc(100vh - 80px);box-shadow:6px 6px 0 var(--magenta)}
+.spine b{font:400 clamp(2.2rem,4.6vw,3.8rem)/.9 var(--shade);color:var(--magenta)}
+.spine h2{writing-mode:vertical-rl;transform:rotate(180deg);font:900 clamp(1.6rem,3.4vw,3rem)/1 var(--display);text-transform:uppercase;white-space:nowrap}
+@media (max-width:760px){.doss{grid-template-columns:minmax(0,1fr)}.spine{position:static;flex-direction:row;padding:10px 14px;max-height:none}.spine h2{writing-mode:horizontal-tb;transform:none;white-space:normal}}
+.dhead{display:flex;flex-wrap:wrap;gap:14px;justify-content:space-between;align-items:flex-start;margin-bottom:22px}
+.dhead p{max-width:760px;background:var(--paper);border:3px solid var(--ink);padding:12px 14px;box-shadow:5px 5px 0 var(--ink)}
+.kind{font:1.15rem var(--term);text-transform:uppercase;background:var(--ink);color:var(--cyan);padding:0 10px;border:2px solid #000}
+.feats{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,230px),1fr));gap:18px}
+.feats div{background:var(--paper);border:3px solid var(--ink);box-shadow:5px 5px 0 var(--ink);padding:14px}
+.feats h3{font:400 .95rem var(--pop);text-transform:uppercase;margin-bottom:6px;color:var(--violet)}
+.feats p{font-size:.97rem}
+.vs{display:grid;grid-template-columns:1fr 1fr;gap:18px;margin-top:22px}
+@media (max-width:700px){.vs{grid-template-columns:1fr}}
+.vs>div{border:3px solid var(--ink);padding:14px;background:var(--paper);box-shadow:5px 5px 0 var(--ink)}
+.vs .after{background:var(--acid)}
+.vs h3{font:900 1.6rem var(--display);text-transform:uppercase}
+.vs ul{margin:8px 0 0;padding-left:20px}
+.step{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.5fr);gap:clamp(16px,3vw,32px);align-items:center;margin-bottom:34px}
+@media (max-width:900px){.step{grid-template-columns:minmax(0,1fr)}}
+.step .n{font:1.4rem var(--term);text-transform:uppercase;background:var(--magenta);color:#fff;padding:0 10px;display:inline-block;transform:rotate(-2deg);border:2px solid var(--ink)}
+.step h3{font:900 clamp(1.8rem,3vw,2.6rem)/1 var(--display);text-transform:uppercase;margin:10px 0}
+.win{border:3px solid #0a246a;border-radius:8px 8px 0 0;background:#ece9d8;box-shadow:8px 8px 0 rgba(0,0,0,.6);overflow:hidden}
+.win .bar{display:flex;align-items:center;justify-content:space-between;padding:4px 6px 4px 10px;color:#fff;font:700 .85rem Tahoma,Verdana,sans-serif;background:linear-gradient(180deg,#0a5fff,#0047d6 40%,#003bb8)}
+.win .bar i{width:24px;height:20px;border:1px solid #fff;border-radius:4px;background:linear-gradient(180deg,#ff8a6b,#d8341a);display:block}
+.win img{border-top:1px solid #888;width:100%}
+.shots{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:3px;background:var(--ink);border:3px solid var(--ink);box-shadow:var(--hard)}
+.shots figure{margin:0;background:#000}
+.shots figcaption{font:1.05rem var(--term);text-transform:uppercase;padding:2px 8px;background:var(--paper)}
+@media (max-width:640px){.shots{grid-template-columns:minmax(0,1fr)}}
+.note{margin-top:22px;border:3px solid var(--ink);border-left:10px solid var(--acid);background:var(--paper);padding:14px 16px;box-shadow:5px 5px 0 var(--ink)}
+.bunker{background:#121014;color:#e0dde6;border:3px solid #000;box-shadow:var(--hard);padding:clamp(16px,3vw,32px)}
+.bunker h3{color:var(--acid);font:400 .95rem var(--pop);text-transform:uppercase;margin-bottom:4px}
+.bunker code{font:1.1rem var(--term);color:var(--cyan)}
+.bunker a{color:var(--cyan)}
+.bunker .feats div{background:#1f1b24;border-color:#000;box-shadow:5px 5px 0 var(--magenta)}
+.bunker .feats p{color:#e0dde6}
+footer{margin-top:clamp(70px,10vw,140px);margin-inline:calc(var(--gut)*-1);background:var(--ink);color:var(--paper);padding:clamp(28px,5vw,60px) var(--gut);overflow:hidden}
+.fbig{font:900 clamp(4rem,20vw,16rem)/.75 var(--display);letter-spacing:-.04em;color:transparent;-webkit-text-stroke:2px var(--magenta);text-transform:uppercase}
+.fbig span{color:var(--concrete);-webkit-text-stroke:0}
+.flinks{display:flex;flex-wrap:wrap;gap:14px;margin-top:22px}
+.fmeta{font:1.1rem var(--term);margin-top:18px;color:#b3aea6;max-width:900px}
+</style>
+</head>
+<body>
+<div class="taskbar"><a class="start" href="../">◤ iamT</a><nav aria-label="Seções"><a href="#problema">Para que serve</a><a href="#recursos">O que faz</a><a href="#fluxo">Como funciona</a><a href="#skins">Skins</a><a href="#instalar">Instalar</a></nav><span class="tray">grátis · Windows</span></div>
+<div class="wrap">
+<header>
+  <div class="stamp"><span>confidencial</span><span>programa gratuito</span><span class="r">sem conta · sem nuvem</span></div>
+  <h1>Coleção <span>Game</span></h1>
+  <p class="lede">Um programa de Windows para organizar a sua coleção de games, consoles, controles, quadrinhos e action figures. Cadastre digitando o nome: a capa e a sinopse vêm sozinhas. Tudo fica guardado no seu computador.</p>
+  <dl class="metrics"><div><dt>Para quem</dt><dd>Quem coleciona e quer tudo em ordem</dd></div><div><dt>Plataforma</dt><dd>Windows 10 e 11</dd></div><div><dt>Preço</dt><dd>Gratuito</dd></div></dl>
+  <div class="cta"><a class="btn big" href="https://github.com/iamtgames/colecao-game/releases/latest/download/Instalar-Colecao-Game.exe" download>Baixar para Windows ↓</a><small>instalador .exe · cerca de 91 MB · sempre a versão mais recente</small><a class="btn alt" href="https://github.com/iamtgames/colecao-game" rel="noopener">Código no GitHub ↗</a></div>
+  <figure class="crt"><img src="img/colecao.webp" width="1800" height="1125" alt="Tela principal do programa com a coleção em capas, filtros por plataforma e resumo de itens e valor investido"><figcaption><span>A coleção em capas, com filtro por plataforma e o resumo do que foi investido</span><span>● ● ●</span></figcaption></figure>
 </header>
-<main>
-  <div class="hero wide">
-    <span class="stamp">GRÁTIS · SEM CONTA · SEM NUVEM</span>
-    <h1>Coleção <span>Game</span></h1>
-    <p class="lede">Um programa de Windows para organizar a sua coleção de games, consoles, controles, quadrinhos e action figures. Cadastre digitando o nome: a capa e a sinopse vêm sozinhas. Tudo fica guardado no seu computador.</p>
-    <dl class="facts">
-      <div><dt>Para quem</dt><dd>Quem coleciona e quer ter tudo em ordem</dd></div>
-      <div><dt>Plataforma</dt><dd>Windows 10 e 11</dd></div>
-      <div><dt>Preço</dt><dd>Gratuito</dd></div>
-    </dl>
-    <div class="cta">
-      <a class="btn" href="https://github.com/iamtgames/colecao-game/releases/latest/download/Instalar-Colecao-Game.exe" download>Baixar para Windows <span aria-hidden="true">↓</span></a>
-      <small>Instalador .exe · cerca de 91 MB · versão 0.7.0</small>
-    </div>
+
+<section class="doss" id="problema" aria-labelledby="t1"><div class="spine"><b>01</b><h2 id="t1">Para que serve</h2></div><div>
+  <div class="dhead"><p>Quem coleciona acaba com a lista num caderno, os preços em outra planilha e as conversas com vendedores perdidas no WhatsApp. Na hora de vender, trocar ou comprar, falta informação: o que eu já tenho, quanto paguei, de quem comprei, o que está a caminho. O Coleção Game junta isso num lugar só, com cara de jogo e sem exigir cadastro.</p><span class="kind">chega de planilha</span></div>
+  <div class="vs"><div><h3>Antes</h3><ul><li>Lista em planilha, sem imagem</li><li>Preço pago esquecido</li><li>Encomendas sem acompanhamento</li><li>Anúncio escrito do zero a cada venda</li></ul></div>
+  <div class="after"><h3>Depois</h3><ul><li>Capa e sinopse buscadas sozinhas</li><li>Gasto por item, por vendedor e total</li><li>Aba "A caminho" avisa quando a entrega atrasa</li><li>Gerador de anúncio com as suas fotos</li></ul></div></div>
+</div></section>
+
+<section class="doss" id="recursos" aria-labelledby="t2"><div class="spine"><b>02</b><h2 id="t2">O que faz</h2></div><div>
+  <div class="dhead"><p>Tudo o que uma coleção precisa, no mesmo programa.</p><span class="kind">recursos</span></div>
+  <div class="feats">
+    <div><h3>Capa e sinopse</h3><p>Digite o nome e o programa encontra a capa e o resumo em português, usando as bases IGDB e RAWG.</p></div>
+    <div><h3>Gastos e vendas</h3><p>Quanto você pagou, vendeu e recebeu. Presentes não entram no investido.</p></div>
+    <div><h3>Vendedores</h3><p>Contatos por WhatsApp, e-mail e redes, histórico de compras, prazo médio de entrega e agenda de lives.</p></div>
+    <div><h3>Lista de desejos</h3><p>O que você quer comprar. Um clique transforma o desejo em encomenda a caminho.</p></div>
+    <div><h3>Relatórios em PDF</h3><p>Checklist da coleção, compras por vendedor, vendas feitas e desejos, com o seu cartão de apresentação no topo.</p></div>
+    <div><h3>Foto pelo celular</h3><p>Escaneie um QR Code, tire a foto do item com o celular e ela chega na ficha, pelo Wi-Fi de casa. Clique na foto para vê-la maior ou apagá-la.</p></div>
   </div>
-  <figure class="wide hero-shot">
-    <div class="window"><div class="bar"><i><b></b></i>Coleção Game · Minha coleção</div><img src="img/colecao.webp" width="1800" height="1125" alt="Tela principal do programa com a coleção em capas, filtros por plataforma e resumo de itens e valor investido"></div>
-    <figcaption>A coleção em capas, com filtro por plataforma e resumo do que foi investido.</figcaption>
-  </figure>
+</div></section>
 
-  <section class="col" id="problema">
-    <span class="label">Para que serve</span>
-    <h2>Chega de planilha e de anotação solta</h2>
-    <div class="intro">
-      <p>Quem coleciona acaba com a lista num caderno, os preços em outra planilha e as conversas com vendedores perdidas no WhatsApp. Na hora de vender, trocar ou comprar, falta informação: o que eu já tenho, quanto paguei, de quem comprei, o que está a caminho.</p>
-      <p>O Coleção Game junta isso num lugar só, com cara de jogo e sem exigir cadastro nem internet para o dia a dia.</p>
-    </div>
-    <div class="contrast">
-      <div><h3>Antes</h3><ul><li>Lista em planilha, sem imagem</li><li>Preço pago esquecido</li><li>Encomendas sem acompanhamento</li><li>Anúncio escrito do zero a cada venda</li></ul></div>
-      <div class="after"><h3>Depois</h3><ul><li>Capa e sinopse buscadas sozinhas</li><li>Gasto por item, por vendedor e total</li><li>Aba "A caminho" avisa quando a entrega atrasa</li><li>Gerador de anúncio com as suas fotos</li></ul></div>
-    </div>
-  </section>
+<section class="doss" id="fluxo" aria-labelledby="t3"><div class="spine"><b>03</b><h2 id="t3">Como funciona</h2></div><div>
+  <div class="dhead"><p>Do cadastro ao relatório, em três passos.</p><span class="kind">passo a passo</span></div>
+  <div class="step"><div><span class="n">Passo 1</span><h3>Cadastre pelo nome</h3><p>Escolha o tipo e a plataforma, digite o nome e salve. Na primeira busca online o programa pede a sua autorização. Só o nome do jogo é enviado, nunca os seus dados.</p></div><figure class="win" style="margin:0"><div class="bar">Ficha do item<i></i></div><img src="img/ficha.webp" width="1800" height="1125" alt="Ficha de um jogo com capa, sinopse, valor pago, vendedor e botões para vender, editar e gerar anúncio" loading="lazy"></figure></div>
+  <div class="step"><div><span class="n">Passo 2</span><h3>Acompanhe vendedores e entregas</h3><p>Cada compra fica ligada a um vendedor. Você vê quanto gastou com cada um, quanto ele costuma demorar e quando é a próxima live.</p></div><figure class="win" style="margin:0"><div class="bar">Vendedores<i></i></div><img src="img/vendedores.webp" width="1800" height="1125" alt="Lista de vendedores com agenda semanal de lives, botões de contato, gasto e histórico" loading="lazy"></figure></div>
+  <div class="step"><div><span class="n">Passo 3</span><h3>Imprima ou envie a sua lista</h3><p>Gere o checklist em PDF, com o seu cartão no topo, e envie pelo WhatsApp. O PDF é salvo na pasta Documentos e o programa abre o WhatsApp para você anexar.</p></div><figure class="win" style="margin:0"><div class="bar">Relatórios<i></i></div><img src="img/relatorio.webp" width="1800" height="1125" alt="Checklist da coleção com cartão de perfil no topo e botões de enviar pelo WhatsApp e salvar PDF" loading="lazy"></figure></div>
+</div></section>
 
-  <section class="col" id="recursos">
-    <span class="label">O que faz</span>
-    <h2>Tudo o que uma coleção precisa</h2>
-    <div class="results">
-      <div><strong>Capa e sinopse</strong><p>Digite o nome e o programa encontra a capa e o resumo em português, usando as bases IGDB e RAWG.</p></div>
-      <div><strong>Gastos e vendas</strong><p>Quanto você pagou, vendeu e recebeu. Presentes não entram no investido.</p></div>
-      <div><strong>Vendedores</strong><p>Contatos por WhatsApp, e-mail e redes, histórico de compras, prazo médio de entrega e agenda de lives.</p></div>
-      <div><strong>Lista de desejos</strong><p>O que você quer comprar. Um clique transforma o desejo em encomenda a caminho.</p></div>
-      <div><strong>Relatórios em PDF</strong><p>Checklist da coleção, compras por vendedor, vendas feitas e desejos, com o seu cartão de apresentação no topo.</p></div>
-      <div><strong>Foto pelo celular</strong><p>Escaneie um QR Code, tire a foto do item com o celular e ela chega na ficha, pelo Wi-Fi de casa.</p></div>
-    </div>
-  </section>
-
-  <section class="wide" id="fluxo">
-    <div class="col" style="margin-inline:0"><span class="label">Como funciona</span><h2>Do cadastro ao relatório</h2></div>
-    <div class="flow">
-      <div class="step"><div class="txt"><span class="n">Passo 1</span><h3>Cadastre pelo nome</h3><p>Escolha o tipo e a plataforma, digite o nome e salve. Na primeira busca online o programa pede a sua autorização. Só o nome do jogo é enviado, nunca os seus dados.</p></div>
-        <figure class="window"><div class="bar"><i><b></b></i>Ficha do item</div><img src="img/ficha.webp" width="1800" height="1125" alt="Ficha de um jogo com capa, sinopse, valor pago, vendedor e botões para vender, editar e gerar anúncio" loading="lazy"></figure></div>
-      <div class="step"><div class="txt"><span class="n">Passo 2</span><h3>Acompanhe vendedores e entregas</h3><p>Cada compra fica ligada a um vendedor. Você vê quanto gastou com cada um, quanto ele costuma demorar e quando é a próxima live.</p></div>
-        <figure class="window"><div class="bar"><i><b></b></i>Vendedores</div><img src="img/vendedores.webp" width="1800" height="1125" alt="Lista de vendedores com agenda semanal de lives, botões de contato, gasto e histórico" loading="lazy"></figure></div>
-      <div class="step"><div class="txt"><span class="n">Passo 3</span><h3>Imprima ou envie a sua lista</h3><p>Gere o checklist em PDF, com o seu cartão no topo, e envie pelo WhatsApp. O PDF é salvo na pasta Documentos e o programa abre o WhatsApp para você anexar.</p></div>
-        <figure class="window"><div class="bar"><i><b></b></i>Relatórios</div><img src="img/relatorio.webp" width="1800" height="1125" alt="Checklist da coleção com cartão de perfil no topo e botões de enviar pelo WhatsApp e salvar PDF" loading="lazy"></figure></div>
-    </div>
-  </section>
-
-  <section class="wide" id="skins">
-    <div class="col" style="margin-inline:0"><span class="label">Aparência</span><h2>Nove skins para trocar na hora</h2>
-      <div class="intro"><p>Três simples (Preto, Concreto e Noir) e seis temáticas (Neon-noir, Sci-fi, Cyberpunk, Futebol, GTA e Extraterrestre). A troca vale para todas as telas, inclusive as molduras das capas e os relatórios.</p></div></div>
-    <div class="skins">
-      <figure><div class="window"><img src="img/skin_gta.webp" width="1800" height="1125" alt="Skin GTA" loading="lazy"></div><figcaption>GTA</figcaption></figure>
-      <figure><div class="window"><img src="img/skin_alien.webp" width="1800" height="1125" alt="Skin Extraterrestre" loading="lazy"></div><figcaption>Extraterrestre</figcaption></figure>
-      <figure><div class="window"><img src="img/skin_cyber.webp" width="1800" height="1125" alt="Skin Cyberpunk" loading="lazy"></div><figcaption>Cyberpunk</figcaption></figure>
-      <figure><div class="window"><img src="img/skin_futebol.webp" width="1800" height="1125" alt="Skin Futebol" loading="lazy"></div><figcaption>Futebol</figcaption></figure>
-      <figure><div class="window"><img src="img/skin_scifi.webp" width="1800" height="1125" alt="Skin Sci-fi" loading="lazy"></div><figcaption>Sci-fi</figcaption></figure>
-      <figure><div class="window"><img src="img/skin_noir.webp" width="1800" height="1125" alt="Skin Noir" loading="lazy"></div><figcaption>Noir</figcaption></figure>
-    </div>
-  </section>
-
-  <section class="col" id="instalar">
-    <span class="label">Instalação</span>
-    <h2>Dois cliques e pronto</h2>
-    <div class="intro">
-      <p>Baixe o instalador, abra e siga as telas. Ele instala por cima da versão anterior, sem apagar a sua coleção, que fica na pasta Documentos do seu usuário.</p>
-    </div>
-    <div class="note"><b>Aviso do Windows:</b> como o programa é independente e ainda não tem assinatura digital paga, o Windows pode mostrar "O Windows protegeu o computador". Clique em "Mais informações" e depois em "Executar assim mesmo". O programa não pede conta, senha nem acesso aos seus outros arquivos.</div>
-  </section>
-
-  <div class="tech wide" id="tecnico">
-    <span class="label">Para quem quer os detalhes</span>
-    <h2>Como foi construído</h2>
-    <div class="intro" style="max-width:var(--read)"><p>Um programa de verdade, que instala, abre numa janela própria e guarda tudo no seu computador. A interface é web por dentro, empacotada como aplicativo de desktop.</p></div>
-    <div class="stack">
-      <div><h3>Aplicativo Windows</h3><p>Electron com instalador NSIS em português, janela sem moldura e ícone na bandeja do sistema.</p></div>
-      <div><h3>Dados</h3><p>Um arquivo <code>colecao.json</code> em Documentos, com cópias de segurança automáticas. Desinstalar ou atualizar não apaga a coleção.</p></div>
-      <div><h3>Capas e sinopses</h3><p>Um pequeno serviço próprio consulta IGDB e RAWG e traduz o texto. Só o nome digitado é enviado, e só depois da sua autorização.</p></div>
-      <div><h3>Foto pelo celular</h3><p>Servidor local temporário, acessível só na sua rede e com código aleatório. Fecha em 15 minutos ou ao terminar.</p></div>
-      <div><h3>Segurança</h3><p>O servidor interno só aceita pedidos do próprio programa. Nenhuma chave ou senha fica dentro do instalador.</p></div>
-      <div><h3>Código aberto</h3><p>O código está no <a href="https://github.com/iamtgames/colecao-game">GitHub</a>. Dicas e sugestões são bem-vindas.</p></div>
-    </div>
+<section class="doss" id="skins" aria-labelledby="t4"><div class="spine"><b>04</b><h2 id="t4">Skins</h2></div><div>
+  <div class="dhead"><p>Nove skins para trocar na hora: três simples (Preto, Concreto e Noir) e seis temáticas (Neon-noir, Sci-fi, Cyberpunk, Futebol, GTA e Extraterrestre). A troca vale para todas as telas, inclusive as molduras das capas e os relatórios.</p><span class="kind">aparência</span></div>
+  <div class="shots">
+    <figure><img src="img/skin_gta.webp" width="1800" height="1125" alt="Skin GTA" loading="lazy"><figcaption>GTA</figcaption></figure>
+    <figure><img src="img/skin_alien.webp" width="1800" height="1125" alt="Skin Extraterrestre" loading="lazy"><figcaption>Extraterrestre</figcaption></figure>
+    <figure><img src="img/skin_cyber.webp" width="1800" height="1125" alt="Skin Cyberpunk" loading="lazy"><figcaption>Cyberpunk</figcaption></figure>
+    <figure><img src="img/skin_futebol.webp" width="1800" height="1125" alt="Skin Futebol" loading="lazy"><figcaption>Futebol</figcaption></figure>
+    <figure><img src="img/skin_scifi.webp" width="1800" height="1125" alt="Skin Sci-fi" loading="lazy"><figcaption>Sci-fi</figcaption></figure>
+    <figure><img src="img/skin_noir.webp" width="1800" height="1125" alt="Skin Noir" loading="lazy"><figcaption>Noir</figcaption></figure>
   </div>
+</div></section>
 
-  <footer class="wide">
-    <p>Feito por iamT. Dúvidas, sugestões ou um café: <a href="mailto:marioturbino@icloud.com">marioturbino@icloud.com</a></p>
-    <p>Todos os itens, nomes de vendedores, contatos e valores mostrados nas imagens são exemplos fictícios, criados para esta demonstração. Nomes de jogos e consoles pertencem aos seus respectivos donos; o programa não é afiliado a nenhuma dessas empresas e as capas são buscadas em bases públicas.</p>
-  </footer>
-</main>
-</body></html>
+<section class="doss" id="instalar" aria-labelledby="t5"><div class="spine"><b>05</b><h2 id="t5">Instalar</h2></div><div>
+  <div class="dhead"><p>Baixe o instalador, abra e siga as telas. Ele instala por cima da versão anterior, sem apagar a sua coleção, que fica na pasta Documentos do seu usuário.</p><span class="kind">dois cliques</span></div>
+  <div class="cta" style="margin-top:0"><a class="btn big" href="https://github.com/iamtgames/colecao-game/releases/latest/download/Instalar-Colecao-Game.exe" download>Baixar para Windows ↓</a></div>
+  <div class="note"><b>Aviso do Windows:</b> como o programa é independente e ainda não tem assinatura digital paga, o Windows pode mostrar "O Windows protegeu o computador". Clique em "Mais informações" e depois em "Executar assim mesmo". O programa não pede conta, senha nem acesso aos seus outros arquivos.</div>
+</div></section>
+
+<section class="doss" id="tecnico" aria-labelledby="t6"><div class="spine"><b>06</b><h2 id="t6">Por dentro</h2></div><div>
+  <div class="dhead"><p>Um programa de verdade, que instala, abre numa janela própria e guarda tudo no seu computador. A interface é web por dentro, empacotada como aplicativo de desktop.</p><span class="kind">como foi construído</span></div>
+  <div class="bunker"><div class="feats">
+    <div><h3>Aplicativo Windows</h3><p>Electron com instalador NSIS em português, janela sem moldura e ícone na bandeja do sistema.</p></div>
+    <div><h3>Dados</h3><p>Um arquivo <code>colecao.json</code> em Documentos, com cópias de segurança automáticas. Desinstalar ou atualizar não apaga a coleção.</p></div>
+    <div><h3>Capas e sinopses</h3><p>Um pequeno serviço próprio consulta IGDB e RAWG e traduz o texto. Só o nome digitado é enviado, e só depois da sua autorização.</p></div>
+    <div><h3>Foto pelo celular</h3><p>Servidor local temporário, acessível só na sua rede e com código aleatório. Fecha em 15 minutos ou ao terminar.</p></div>
+    <div><h3>Segurança</h3><p>O servidor interno só aceita pedidos do próprio programa. Nenhuma chave ou senha fica dentro do instalador.</p></div>
+    <div><h3>Código aberto</h3><p>O código está no <a href="https://github.com/iamtgames/colecao-game">GitHub</a>. Dicas e sugestões são bem-vindas.</p></div>
+  </div></div>
+</div></section>
+</div>
+
+<footer>
+  <div class="wrap"><div class="fbig" aria-hidden="true">Coleção <span>Game</span></div>
+  <div class="flinks"><a class="btn" href="https://github.com/iamtgames/colecao-game/releases/latest/download/Instalar-Colecao-Game.exe" download>Baixar ↓</a><a class="btn alt" href="../">← Voltar para iamT</a></div>
+  <p class="fmeta">Feito por iamT. Dúvidas, sugestões ou um café: <a href="mailto:marioturbino@icloud.com">marioturbino@icloud.com</a></p>
+  <p class="fmeta">Todos os itens, nomes de vendedores, contatos e valores mostrados nas imagens são exemplos fictícios, criados para esta demonstração. Nomes de jogos e consoles pertencem aos seus respectivos donos; o programa não é afiliado a nenhuma dessas empresas e as capas são buscadas em bases públicas.</p>
+  <p class="fmeta">© 2026 iamT</p></div>
+</footer>
+</body>
+</html>
